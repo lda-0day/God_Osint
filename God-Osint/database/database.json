@@ -50,6 +50,12 @@
         "url": "https://www.user-searcher.com/"
       },
       {
+        "name": "UserSearch🖥️ (freemium)",
+        "type": "url",
+        "url": "https://usersearch.com/",
+        "description": "Username, email and phone research through public sources and integrated premium data in one platform. Some username searches need no account; full access requires an account and premium data is paid."
+      },
+      {
         "name": "UserNameCheckers-List📝",
         "type": "url",
         "url": "https://github.com/soxoj/osint-namecheckers-list"
